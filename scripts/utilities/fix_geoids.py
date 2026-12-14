@@ -22,7 +22,7 @@ def main():
   # Parse the arguments from the shell execution
   args = parser.parse_args()
 
-  p = Path(f"../pipeline/{args.indicator}/v{args.version}/score_output/combined_{args.indicator}.csv") # Assumes scripts directory active
+  p = Path(f"./pipeline/{args.indicator}/v{args.version}/score_output/combined_{args.indicator}.csv") # Assumes scripts directory active
 
   df = pd.read_csv(p, dtype={"block_group_geoid": str})
 

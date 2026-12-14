@@ -363,15 +363,15 @@ def parse_args(argv: list[str] | None = None):
     "-e", "--extent",
     choices = ["us", "state", "both"],
     default="us",
-    help="The extent across which to produce exports i.e. US percentiles or State percentiles. Default: us", # Currently not available for state - have not exported this from EJAM.
+    help="The extent across which to produce exports i.e. US percentiles or State percentiles. Default: us",
   )
 
   parser.add_argument(
     "-v", "--version",
     type=str,
     choices = ["3_2022", "4_2024"],
-    default="3_2022",
-    help="EJSCREEN version. Default: 3_2022",
+    default="4_2024",
+    help="EJSCREEN version. Default: 4_2024",
   )
 
   parser.add_argument(

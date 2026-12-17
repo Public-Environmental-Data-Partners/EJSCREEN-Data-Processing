@@ -116,7 +116,8 @@ class _PathResolver:
             required_shared_assets.get(dependency),
             f"{indicator}.versions.{version}.required_shared_assets.{dependency}",
         )
-
+
+
     # WARNING: this method reads only `relative_path_template` from shared_config.json,
     # for both the "preprocessed_input" and "downloads" categories. build_manifest accepts
     # either `relative_path` or `relative_path_template`, so the two can disagree. Shared
